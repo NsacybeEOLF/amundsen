@@ -1,9 +1,9 @@
-# GDSTextField
-GDSTextField for multiple text field with single characters input for each text field with equal width and height.
+# tearsheet
+tearsheet for multiple text field with single characters input for each text field with equal width and height.
 
-![alt tag] (https://raw.githubusercontent.com/dayitv89/GDSTextField/master/projectImage.png)
+![alt tag] (https://raw.githubusercontent.com/dayitv89/tearsheet/master/projectImage.png)
 
-Just make a UIView in storyboard and connect to GDSTextField object, and add this line into code
+Just make a UIView in storyboard and connect to tearsheet object, and add this line into code
 ```
 [txtField1 setFields:5
      backgroundColor:[UIColor whiteColor]
@@ -26,7 +26,7 @@ Just make a UIView in storyboard and connect to GDSTextField object, and add thi
              andDelegate:self];
 ```
 
-when you want text of GDSTextField, get it simple
+when you want text of tearsheet, get it simple
 ```
 NSLog(@"value of textfield1 %@, textField2 %@",txtField1.text, txtField2.text);
 ```
